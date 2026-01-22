@@ -2,6 +2,6 @@
 
 ## Getting Started
 
-A new Flutter project.
+A Flutter project.
 
 This project is a starting point for me because this is my first Flutter project/Flutter application.
